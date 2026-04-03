@@ -45,7 +45,7 @@ El resultado final del proyecto es un dashboard en Tableau que permite:
 - Explorar datos de forma interactiva
 
 🔗 **Ver dashboard en Tableau Public**  
-*(añadir enlace cuando lo publiques)*
+https://public.tableau.com/views/LamineY_Scouting_FINAL_PUBLIC/LamineY_Scouting_Replacement_Dashboard?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ---
 
